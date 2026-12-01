@@ -17,7 +17,7 @@
   "functions": [
     {
       "source": ".",
-      "codebase": "default",
+      "codebase": "colaborador",
       "runtime": "nodejs24",
       "predeploy": [
         "npm run build"
